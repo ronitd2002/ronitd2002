@@ -3,8 +3,4 @@
 ---
 # Hello World !
 
-My name is **Ronit Dutta** and I am a final year Integrated Physics MSc student at the **Indian Institute of Technology, Kharagpur**. I work primarily in the field of quantum computing, deep learning and quantum machine learning. 
-
-Algorithms - 
-
-1. Quantum Arithmetic - [repo](https://github.com/ronitd2002/quantum_arithmetic/)
+My name is **Ronit Dutta** and I am a PhD researcher at the **Singapore University of Technology and Design**. I work primarily in the field of optimization, statistical physics and quantum computing.
